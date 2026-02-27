@@ -1,0 +1,500 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:13.90,0:00:14.94,Default,,0,0,0,,{\an8}Meow.
+Dialogue: 0,0:00:15.03,0:00:16.95,Default,,0,0,0,,[Douxie whistling]
+Dialogue: 0,0:00:17.45,0:00:18.70,Default,,0,0,0,,[theme music playing]
+Dialogue: 0,0:00:46.94,0:00:50.24,Default,,0,0,0,,{\an8}-[horse neighs]\N-[knight] What manner of sorcery is this?
+Dialogue: 0,0:00:54.74,0:00:56.16,Default,,0,0,0,,{\an8}Wow!
+Dialogue: 0,0:00:56.24,0:00:58.87,Default,,0,0,0,,{\an8}-Sir Lancelot, um--\N-He's so handsome.
+Dialogue: 0,0:00:58.95,0:01:00.29,Default,,0,0,0,,-I-- We--\N-[Lancelot] Wait!
+Dialogue: 0,0:01:00.37,0:01:02.87,Default,,0,0,0,,{\an8}Aren't you Merlin's errand boy?
+Dialogue: 0,0:01:02.95,0:01:05.37,Default,,0,0,0,,{\an8}-Apprentice.\N-He's like a angel-man.
+Dialogue: 0,0:01:05.58,0:01:07.71,Default,,0,0,0,,-Whoa! [whimpering]\N-[cracking]
+Dialogue: 0,0:01:07.79,0:01:09.04,Default,,0,0,0,,-[knights gasp]\N-[horse neighs]
+Dialogue: 0,0:01:09.25,0:01:10.09,Default,,0,0,0,,[clears throat]
+Dialogue: 0,0:01:10.75,0:01:12.84,Default,,0,0,0,,-The devil--?\N-[all gasp]
+Dialogue: 0,0:01:13.09,0:01:15.09,Default,,0,0,0,,{\an8}[groans] What? How did I--
+Dialogue: 0,0:01:15.17,0:01:17.01,Default,,0,0,0,,{\an8}-Jim! Are you okay?\N-[Lancelot] Troll!
+Dialogue: 0,0:01:17.09,0:01:19.05,Default,,0,0,0,,{\an8}Troll! To arms!
+Dialogue: 0,0:01:19.26,0:01:21.14,Default,,0,0,0,,-[knights grunt]\N-Wait! Chill out, lads!
+Dialogue: 0,0:01:21.22,0:01:22.35,Default,,0,0,0,,Chill? Out?
+Dialogue: 0,0:01:22.43,0:01:25.10,Default,,0,0,0,,{\an8}Take a breath, all right?\NHe's one of the good ones.
+Dialogue: 0,0:01:25.18,0:01:26.31,Default,,0,0,0,,{\an8}There are no good ones.
+Dialogue: 0,0:01:26.68,0:01:29.60,Default,,0,0,0,,{\an8}-[grunts]\N-Monsters are forbidden in Arthur's lands.
+Dialogue: 0,0:01:29.94,0:01:32.86,Default,,0,0,0,,{\an8}You'll hang before the king\Nfor your insolence.
+Dialogue: 0,0:01:32.94,0:01:35.73,Default,,0,0,0,,{\an8}Whoa, he even talks like an angel.
+Dialogue: 0,0:01:35.82,0:01:37.82,Default,,0,0,0,,{\an8}Wait, what's an "insolence"? [grunts]
+Dialogue: 0,0:01:37.90,0:01:39.19,Default,,0,0,0,,[horse neighs]
+Dialogue: 0,0:01:41.53,0:01:43.24,Default,,0,0,0,,[Steve shouts] Let go of me!
+Dialogue: 0,0:01:43.66,0:01:46.08,Default,,0,0,0,,I want my one phone call! [grunts]
+Dialogue: 0,0:01:47.91,0:01:49.83,Default,,0,0,0,,This place was cooler flying.
+Dialogue: 0,0:01:49.92,0:01:52.09,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:01:52.29,0:01:54.17,Default,,0,0,0,,Claire? What happened?
+Dialogue: 0,0:01:54.25,0:01:56.09,Default,,0,0,0,,What are we doing at a Renn faire?
+Dialogue: 0,0:01:56.17,0:01:57.00,Default,,0,0,0,,-[sizzles]\N-Aah!
+Dialogue: 0,0:01:57.09,0:01:59.72,Default,,0,0,0,,-Jim!\N-We're prisoners in the, uh, Dark Ages.
+Dialogue: 0,0:01:59.80,0:02:02.51,Default,,0,0,0,,-Mid 12th century with no way home.\N-[Steve yelps]
+Dialogue: 0,0:02:02.59,0:02:04.97,Default,,0,0,0,,It's not an ideal situation.
+Dialogue: 0,0:02:05.06,0:02:08.61,Default,,0,0,0,,Ideal? Jim has a shard of evil magic\Nin his chest!
+Dialogue: 0,0:02:08.68,0:02:13.39,Default,,0,0,0,,Actually, I'm still hurt,\Nbut it feels different somehow.
+Dialogue: 0,0:02:13.48,0:02:15.27,Default,,0,0,0,,Modrax's miracles, he's right!
+Dialogue: 0,0:02:15.44,0:02:19.40,Default,,0,0,0,,When we jumped back in time, it must have\Nfrozen the corruption in place.
+Dialogue: 0,0:02:19.61,0:02:21.74,Default,,0,0,0,,Uh, seems I missed a lot.
+Dialogue: 0,0:02:21.82,0:02:24.07,Default,,0,0,0,,-Don't you work at the cafe?\N-Part time.
+Dialogue: 0,0:02:24.16,0:02:26.45,Default,,0,0,0,,And thanks for always tipping, by the way.
+Dialogue: 0,0:02:26.54,0:02:27.71,Default,,0,0,0,,He's Merlin's apprentice.
+Dialogue: 0,0:02:27.79,0:02:29.58,Default,,0,0,0,,-It's a long story.\N-[Lancelot] Open the gate!
+Dialogue: 0,0:02:29.75,0:02:32.84,Default,,0,0,0,,We have foreigners awaiting judgment\Nfor King Arthur.
+Dialogue: 0,0:02:32.92,0:02:34.17,Default,,0,0,0,,Nah, no worries.
+Dialogue: 0,0:02:34.25,0:02:35.63,Default,,0,0,0,,Camelot's my old turf.
+Dialogue: 0,0:02:36.84,0:02:38.55,Default,,0,0,0,,-Just follow my lead.\N-[guards shouting]
+Dialogue: 0,0:02:38.63,0:02:42.01,Default,,0,0,0,,-[Douxie] Be inconspicuous.\N-[guard] Aye for prisoners! Coming!
+Dialogue: 0,0:02:44.01,0:02:46.55,Default,,0,0,0,,-[grunts]\N-Gunmar's threatening our borders.
+Dialogue: 0,0:02:46.64,0:02:48.14,Default,,0,0,0,,Double our patrols.
+Dialogue: 0,0:02:48.22,0:02:50.56,Default,,0,0,0,,Here are the trespassers, my lord.
+Dialogue: 0,0:02:50.64,0:02:51.73,Default,,0,0,0,,[Arthur] A Troll?
+Dialogue: 0,0:02:51.81,0:02:53.31,Default,,0,0,0,,I thought I made it clear,
+Dialogue: 0,0:02:53.40,0:02:57.03,Default,,0,0,0,,your kind are unwelcome\Nwhen I banished you all from the realm.
+Dialogue: 0,0:02:57.11,0:03:00.49,Default,,0,0,0,,-Don't you mean "betrayed"?\N-[huffs] Morgana!
+Dialogue: 0,0:03:00.57,0:03:02.66,Default,,0,0,0,,Inconspicuous, remember? [clears throat]
+Dialogue: 0,0:03:02.74,0:03:06.12,Default,,0,0,0,,You gave the woods\Nto enchanted creatures like these.
+Dialogue: 0,0:03:06.20,0:03:07.33,Default,,0,0,0,,You'd break that vow?
+Dialogue: 0,0:03:07.41,0:03:12.42,Default,,0,0,0,,These beasts care not,\Nespecially not this spy of Gunmar's!
+Dialogue: 0,0:03:12.50,0:03:14.13,Default,,0,0,0,,Stop calling me a beast!
+Dialogue: 0,0:03:14.25,0:03:16.25,Default,,0,0,0,,[groans] Wait. Gunmar?
+Dialogue: 0,0:03:16.34,0:03:19.43,Default,,0,0,0,,[voice squeaks] Your Highness, ahem,\Nit's good to see you again.
+Dialogue: 0,0:03:19.50,0:03:22.67,Default,,0,0,0,,-And you are?\N-Hisirdoux, Merlin's apprentice.
+Dialogue: 0,0:03:22.76,0:03:24.93,Default,,0,0,0,,I assure you he is no threat.
+Dialogue: 0,0:03:25.01,0:03:27.72,Default,,0,0,0,,That's my judgment to make, boy.
+Dialogue: 0,0:03:27.93,0:03:30.14,Default,,0,0,0,,-Trolls are born of magic...\N-[people gasp]
+Dialogue: 0,0:03:32.39,0:03:33.68,Default,,0,0,0,,...as you are of blood.
+Dialogue: 0,0:03:34.19,0:03:35.69,Default,,0,0,0,,How is their nature a crime?
+Dialogue: 0,0:03:35.77,0:03:39.36,Default,,0,0,0,,When they ravage our lands,\Ntake our loved ones from us.
+Dialogue: 0,0:03:39.44,0:03:43.32,Default,,0,0,0,,I made these laws\Nto hold this fragile land together,
+Dialogue: 0,0:03:43.40,0:03:45.24,Default,,0,0,0,,and they will be abided!
+Dialogue: 0,0:03:45.32,0:03:47.95,Default,,0,0,0,,Leave the wood, the penalty is death.
+Dialogue: 0,0:03:48.03,0:03:50.03,Default,,0,0,0,,What? No! Wait, wait!
+Dialogue: 0,0:03:50.12,0:03:51.71,Default,,0,0,0,,-I'm not a Troll!\N-Whoa, hold-- hold on!
+Dialogue: 0,0:03:51.79,0:03:53.17,Default,,0,0,0,,Isn't this a bit hasty?
+Dialogue: 0,0:03:53.25,0:03:54.50,Default,,0,0,0,,Bring him to the sunlight.
+Dialogue: 0,0:03:54.58,0:03:56.92,Default,,0,0,0,,[Jim grunting]
+Dialogue: 0,0:03:57.13,0:03:58.17,Default,,0,0,0,,Jim! No!
+Dialogue: 0,0:03:58.54,0:04:00.33,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:04:01.21,0:04:05.01,Default,,0,0,0,,-[sizzling]\N-[screaming]
+Dialogue: 0,0:04:05.09,0:04:05.92,Default,,0,0,0,,Stop!
+Dialogue: 0,0:04:07.64,0:04:09.64,Default,,0,0,0,,[Morgana gasps] Shadow magic.
+Dialogue: 0,0:04:10.01,0:04:10.84,Default,,0,0,0,,[Arthur] Morgana...
+Dialogue: 0,0:04:12.14,0:04:13.52,Default,,0,0,0,,is this your witchery?
+Dialogue: 0,0:04:13.60,0:04:14.52,Default,,0,0,0,,Cease it at once!
+Dialogue: 0,0:04:14.60,0:04:18.02,Default,,0,0,0,,Just because you're scared of him\Ndoesn't mean he shouldn't exist!
+Dialogue: 0,0:04:18.11,0:04:19.61,Default,,0,0,0,,It doesn't make him evil.
+Dialogue: 0,0:04:19.69,0:04:21.82,Default,,0,0,0,,But it makes him dangerous.
+Dialogue: 0,0:04:22.03,0:04:24.78,Default,,0,0,0,,I will not fail to protect my kingdom!
+Dialogue: 0,0:04:24.86,0:04:27.66,Default,,0,0,0,,If you give in to fear, that is failing.
+Dialogue: 0,0:04:27.74,0:04:30.87,Default,,0,0,0,,The girl speaks truth.\NPlease listen to her.
+Dialogue: 0,0:04:31.54,0:04:33.00,Default,,0,0,0,,Hmm... [sighs]
+Dialogue: 0,0:04:33.25,0:04:36.55,Default,,0,0,0,,Fine. I will show the Troll mercy.
+Dialogue: 0,0:04:36.75,0:04:37.84,Default,,0,0,0,,He will live...
+Dialogue: 0,0:04:38.33,0:04:39.25,Default,,0,0,0,,in the dungeon.
+Dialogue: 0,0:04:39.50,0:04:40.92,Default,,0,0,0,,-[grunting]\N-Jim--
+Dialogue: 0,0:04:41.00,0:04:42.00,Default,,0,0,0,,He's alive.
+Dialogue: 0,0:04:42.09,0:04:44.26,Default,,0,0,0,,We'll get him out eventually.\NJust trust me.
+Dialogue: 0,0:04:44.34,0:04:47.34,Default,,0,0,0,,As for you, Hisirdoux,\Nshouldn't you be with Merlin?
+Dialogue: 0,0:04:47.43,0:04:51.60,Default,,0,0,0,,Uh, yes. Well, I was busy\Nrecruiting these two.
+Dialogue: 0,0:04:51.68,0:04:53.68,Default,,0,0,0,,They're here to help in the-- in the war!
+Dialogue: 0,0:04:53.77,0:04:56.94,Default,,0,0,0,,This is Claire of the House of Nuñez.
+Dialogue: 0,0:04:57.02,0:04:59.36,Default,,0,0,0,,And... well, this is the village idiot.
+Dialogue: 0,0:04:59.44,0:05:02.44,Default,,0,0,0,,Oh, me? I'm just an "in-so-lent" knight.
+Dialogue: 0,0:05:02.52,0:05:05.52,Default,,0,0,0,,All-state champ! Sir Steve of Palchukia!
+Dialogue: 0,0:05:05.69,0:05:09.78,Default,,0,0,0,,Hmm, if you truly be friends of Camelot,\Nthen prove your worth.
+Dialogue: 0,0:05:09.87,0:05:11.62,Default,,0,0,0,,-Hisirdoux, rejoin Merlin.\N-[grunting]
+Dialogue: 0,0:05:11.70,0:05:14.62,Default,,0,0,0,,[Arthur] Sir Steve,\Nto Lancelot in the barracks.
+Dialogue: 0,0:05:14.70,0:05:17.70,Default,,0,0,0,,-As for you, Mistress Claire--\N-I'll take the girl.
+Dialogue: 0,0:05:17.79,0:05:19.29,Default,,0,0,0,,I could use a new handmaiden.
+Dialogue: 0,0:05:19.37,0:05:20.33,Default,,0,0,0,,[Arthur] It is done.
+Dialogue: 0,0:05:20.42,0:05:23.09,Default,,0,0,0,,Now, out! I have a kingdom to protect.
+Dialogue: 0,0:05:23.34,0:05:25.22,Default,,0,0,0,,-[Galahad] Get in there, creature!\N-[Jim grunts]
+Dialogue: 0,0:05:25.30,0:05:27.14,Default,,0,0,0,,-[door clangs shut]\N-[Galahad laughs]
+Dialogue: 0,0:05:27.22,0:05:29.51,Default,,0,0,0,,You belong in the darkness!
+Dialogue: 0,0:05:30.14,0:05:32.43,Default,,0,0,0,,-[Galahad laughs]\N-At least it's not the Darklands.
+Dialogue: 0,0:05:32.51,0:05:34.60,Default,,0,0,0,,So, what are you in for, skinny?
+Dialogue: 0,0:05:34.68,0:05:36.93,Default,,0,0,0,,-What?\N-Ugh! Your crime?
+Dialogue: 0,0:05:37.14,0:05:40.14,Default,,0,0,0,,Being a Troll\Nwhere I'm not supposed to, I guess.
+Dialogue: 0,0:05:40.23,0:05:41.07,Default,,0,0,0,,Same.
+Dialogue: 0,0:05:41.23,0:05:42.86,Default,,0,0,0,,Arthur has a sick sense of humor.
+Dialogue: 0,0:05:42.94,0:05:45.86,Default,,0,0,0,,Steals my homelands,\Nthen says I'm trespassing there.
+Dialogue: 0,0:05:45.94,0:05:48.19,Default,,0,0,0,,Now Trolls are forbidden
+Dialogue: 0,0:05:48.28,0:05:50.53,Default,,0,0,0,,along with anything else\Nthat's not a fleshbag.
+Dialogue: 0,0:05:50.70,0:05:52.58,Default,,0,0,0,,Actually, I'm half fleshbag.
+Dialogue: 0,0:05:52.66,0:05:53.91,Default,,0,0,0,,[Troll laughs]
+Dialogue: 0,0:05:53.99,0:05:55.58,Default,,0,0,0,,Yeah, and I'm half goblin.
+Dialogue: 0,0:05:55.66,0:05:56.79,Default,,0,0,0,,Waka-chaka!
+Dialogue: 0,0:05:56.87,0:05:58.58,Default,,0,0,0,,Hey, that better be mud.
+Dialogue: 0,0:05:58.87,0:06:00.87,Default,,0,0,0,,-[laughing]\N-[blows raspberry]
+Dialogue: 0,0:06:01.12,0:06:03.96,Default,,0,0,0,,He's at war with more than\Njust the Gumm-Gumms.
+Dialogue: 0,0:06:04.04,0:06:06.88,Default,,0,0,0,,[Troll] Ask Arthur,\Nthe only good Troll's a dead one.
+Dialogue: 0,0:06:06.96,0:06:08.67,Default,,0,0,0,,Same goes for goblins, gnomes,
+Dialogue: 0,0:06:08.76,0:06:12.97,Default,,0,0,0,,and any other so-called "monster"\Nhe doesn't understand.
+Dialogue: 0,0:06:13.89,0:06:16.10,Default,,0,0,0,,-The name's Callista.\N-I'm Jim.
+Dialogue: 0,0:06:16.18,0:06:20.02,Default,,0,0,0,,-Welcome to the rest of your life.\N-[sighs]
+Dialogue: 0,0:06:20.31,0:06:22.60,Default,,0,0,0,,-Well, that went better than expected.\N-Are you kidding?
+Dialogue: 0,0:06:22.69,0:06:26.28,Default,,0,0,0,,Jim's in prison and I'm the servant\Nto a sorceress who tried to kill me.
+Dialogue: 0,0:06:26.36,0:06:28.36,Default,,0,0,0,,Even worse, I can't get a signal!
+Dialogue: 0,0:06:28.44,0:06:30.78,Default,,0,0,0,,Technically speaking,\Nshe hasn't done that yet.
+Dialogue: 0,0:06:30.86,0:06:33.28,Default,,0,0,0,,I don't care!\NWe're not supposed to be here.
+Dialogue: 0,0:06:33.37,0:06:37.17,Default,,0,0,0,,We should be home, together,\Nhelping our friends in the present.
+Dialogue: 0,0:06:37.24,0:06:39.45,Default,,0,0,0,,Their present. The future!
+Dialogue: 0,0:06:39.54,0:06:41.17,Default,,0,0,0,,Whatever! [crying]
+Dialogue: 0,0:06:42.21,0:06:44.21,Default,,0,0,0,,We can't return home... yet.
+Dialogue: 0,0:06:44.88,0:06:48.30,Default,,0,0,0,,Look, Merlin always insisted\Nwe never mess with time.
+Dialogue: 0,0:06:48.38,0:06:50.72,Default,,0,0,0,,We'll have to find a way back\Nwithout screwing up history,
+Dialogue: 0,0:06:50.80,0:06:52.76,Default,,0,0,0,,or there won't be a future to go home to.
+Dialogue: 0,0:06:52.84,0:06:53.88,Default,,0,0,0,,Aw, man!
+Dialogue: 0,0:06:53.97,0:06:59.43,Default,,0,0,0,,Just like in that movie {\i1}Future Warrior 3,{\i0}\Nwhen the robots killed Alfred Einstein.
+Dialogue: 0,0:06:59.52,0:07:01.19,Default,,0,0,0,,-Yeah, exactly.\N-[grunting]
+Dialogue: 0,0:07:01.27,0:07:04.31,Default,,0,0,0,,So, how do we get home?\NYou're the wizard expert here.
+Dialogue: 0,0:07:05.69,0:07:07.11,Default,,0,0,0,,The Time Map! It's here with Merlin!
+Dialogue: 0,0:07:07.27,0:07:10.44,Default,,0,0,0,,It could show us the way back\Nto the present without damaging the past.
+Dialogue: 0,0:07:10.53,0:07:14.78,Default,,0,0,0,,Then what are we waiting for, Dumbledork?\NLet's go get the Time Thingy!
+Dialogue: 0,0:07:14.87,0:07:15.70,Default,,0,0,0,,What about Jim?
+Dialogue: 0,0:07:15.78,0:07:18.45,Default,,0,0,0,,Lake's probably safer down there\Nthan we are up here.
+Dialogue: 0,0:07:18.54,0:07:22.71,Default,,0,0,0,,It's settled. We'll play our roles and\Nstay out of trouble while I get that map.
+Dialogue: 0,0:07:23.87,0:07:24.70,Default,,0,0,0,,[bottle shatters]
+Dialogue: 0,0:07:24.96,0:07:27.84,Default,,0,0,0,,[Merlin] Hisirdoux,\Ndo you have feet for hands?
+Dialogue: 0,0:07:27.92,0:07:29.84,Default,,0,0,0,,All the Slorr juice?
+Dialogue: 0,0:07:29.92,0:07:32.26,Default,,0,0,0,,You know how long it takes\Nto milk one of those?
+Dialogue: 0,0:07:32.34,0:07:35.26,Default,,0,0,0,,Sorry, sir.\NI was just trying to save time.
+Dialogue: 0,0:07:35.34,0:07:37.47,Default,,0,0,0,,[Douxie] Ugh, that hair was a mistake.
+Dialogue: 0,0:07:37.55,0:07:39.39,Default,,0,0,0,,[groans] I remember this.
+Dialogue: 0,0:07:39.47,0:07:40.89,Default,,0,0,0,,"Your cutting corners..."
+Dialogue: 0,0:07:40.97,0:07:42.76,Default,,0,0,0,,...has only cost me time.
+Dialogue: 0,0:07:42.85,0:07:46.69,Default,,0,0,0,,It's hard enough creating Arthur's\Nnew weapon without your mucking about.
+Dialogue: 0,0:07:46.77,0:07:51.07,Default,,0,0,0,,I need you in the workshop,\Nand you're milking the Slorr.
+Dialogue: 0,0:07:51.65,0:07:52.49,Default,,0,0,0,,[whooshes]
+Dialogue: 0,0:07:53.03,0:07:55.53,Default,,0,0,0,,Well, here's hoping this doesn't break\Nthe time-space continuum.
+Dialogue: 0,0:07:56.32,0:07:57.95,Default,,0,0,0,,-[muffled yelp]\N-[gasps] Hey!
+Dialogue: 0,0:07:58.28,0:08:00.07,Default,,0,0,0,,-Aah!\N-Um, hey, me.
+Dialogue: 0,0:08:00.16,0:08:01.16,Default,,0,0,0,,Aah! Doppelgänger!
+Dialogue: 0,0:08:01.24,0:08:03.16,Default,,0,0,0,,You-- you're me. I'm me!
+Dialogue: 0,0:08:03.25,0:08:05.13,Default,,0,0,0,,-No need to panic.\N-Well, how-- how...
+Dialogue: 0,0:08:05.21,0:08:06.84,Default,,0,0,0,,Wait, this can only mean one thing.
+Dialogue: 0,0:08:06.92,0:08:08.09,Default,,0,0,0,,[both] Time travel paradox.
+Dialogue: 0,0:08:08.17,0:08:10.30,Default,,0,0,0,,Double Douxies? This is a disaster!
+Dialogue: 0,0:08:10.38,0:08:11.55,Default,,0,0,0,,[both] Give me a break, Arch!
+Dialogue: 0,0:08:11.63,0:08:13.63,Default,,0,0,0,,[both] Oh, wow. This is wild!
+Dialogue: 0,0:08:13.72,0:08:15.89,Default,,0,0,0,,Let's focus on the here and now.
+Dialogue: 0,0:08:15.97,0:08:19.06,Default,,0,0,0,,-Where having two of us will be--\N-Will be a logistical nightmare.
+Dialogue: 0,0:08:19.26,0:08:21.85,Default,,0,0,0,,I agree, uh, so the easiest solution--
+Dialogue: 0,0:08:21.93,0:08:25.98,Default,,0,0,0,,Is for one of us to go away\Ntill I return to my time.
+Dialogue: 0,0:08:26.06,0:08:27.52,Default,,0,0,0,,Great idea!
+Dialogue: 0,0:08:27.60,0:08:29.81,Default,,0,0,0,,-But which one of us--\N{\i1}-Interminus nocti sluumberso!{\i0}
+Dialogue: 0,0:08:29.90,0:08:31.57,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:08:35.15,0:08:38.70,Default,,0,0,0,,I know this looks bad, but I swear\NI've got this under control.
+Dialogue: 0,0:08:38.78,0:08:42.08,Default,,0,0,0,,If that were true, things in the future\Nhave really changed.
+Dialogue: 0,0:08:42.16,0:08:42.99,Default,,0,0,0,,Ha ha.
+Dialogue: 0,0:08:43.08,0:08:45.25,Default,,0,0,0,,Just don't go blabbing to Merlin, okay?
+Dialogue: 0,0:08:45.33,0:08:46.92,Default,,0,0,0,,I need to stay incognito.
+Dialogue: 0,0:08:47.00,0:08:47.83,Default,,0,0,0,,-Aah!\N-[snoring]
+Dialogue: 0,0:08:47.92,0:08:49.92,Default,,0,0,0,,Fine. This should be fun to watch.
+Dialogue: 0,0:08:52.21,0:08:55.13,Default,,0,0,0,,Hisirdoux, what is taking so long?
+Dialogue: 0,0:08:55.59,0:08:57.97,Default,,0,0,0,,-Just cleaning up another mess.\N-[Archie meows]
+Dialogue: 0,0:09:00.10,0:09:01.94,Default,,0,0,0,,Swore I'd never do this again.
+Dialogue: 0,0:09:02.22,0:09:04.64,Default,,0,0,0,,[Morgana] We spell-casters\Nshould be fleeing to the Wild Wood,
+Dialogue: 0,0:09:04.72,0:09:06.72,Default,,0,0,0,,not slaving away for that fool--
+Dialogue: 0,0:09:06.81,0:09:08.44,Default,,0,0,0,,Mind your tongue, Morgana.
+Dialogue: 0,0:09:08.52,0:09:11.52,Default,,0,0,0,,-You speak treason against our king!\N-I speak truth.
+Dialogue: 0,0:09:12.32,0:09:15.03,Default,,0,0,0,,After all Arthur's done,\Nwhy build this amulet for him?
+Dialogue: 0,0:09:15.11,0:09:17.57,Default,,0,0,0,,It's not for him. It's for all of us.
+Dialogue: 0,0:09:17.65,0:09:21.45,Default,,0,0,0,,Gunmar's war is a threat\Nand the amulet will end it.
+Dialogue: 0,0:09:21.53,0:09:22.36,Default,,0,0,0,,The Time Map!
+Dialogue: 0,0:09:22.45,0:09:27.66,Default,,0,0,0,,Dragonstooth iron must be strong enough\Nto contain the Daylight Stone's power.
+Dialogue: 0,0:09:28.08,0:09:31.67,Default,,0,0,0,,{\i1}Aloochan gloria meia!{\i0}
+Dialogue: 0,0:09:33.21,0:09:34.46,Default,,0,0,0,,[shrieks]
+Dialogue: 0,0:09:34.71,0:09:36.96,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:09:37.05,0:09:38.05,Default,,0,0,0,,Blast it all!
+Dialogue: 0,0:09:38.13,0:09:43.09,Default,,0,0,0,,Hisirdoux, stop gawking about and give me\Na hand with those raw ores over there!
+Dialogue: 0,0:09:43.18,0:09:45.43,Default,,0,0,0,,[groans] Apologies, Master.
+Dialogue: 0,0:09:45.52,0:09:49.44,Default,,0,0,0,,How many more failures before you realize\Nthis amulet of yours is pointless?
+Dialogue: 0,0:09:49.52,0:09:54.90,Default,,0,0,0,,I hear your concerns, but trust me,\Nthe amulet will bring peace.
+Dialogue: 0,0:09:54.98,0:09:56.98,Default,,0,0,0,,At the cost of all we hold dear!
+Dialogue: 0,0:09:58.28,0:10:00.91,Default,,0,0,0,,How long before he comes for us?
+Dialogue: 0,0:10:00.99,0:10:02.28,Default,,0,0,0,,You're a fool, Merlin.
+Dialogue: 0,0:10:02.49,0:10:03.78,Default,,0,0,0,,And an old one at that.
+Dialogue: 0,0:10:07.00,0:10:09.21,Default,,0,0,0,,Oh, forget her. We've got this, right?
+Dialogue: 0,0:10:09.46,0:10:11.50,Default,,0,0,0,,What is this strangeness?
+Dialogue: 0,0:10:11.58,0:10:12.79,Default,,0,0,0,,Put your hand down.
+Dialogue: 0,0:10:12.88,0:10:16.26,Default,,0,0,0,,It's a high-five. It's a sign of victory\Namongst barbarian tribes.
+Dialogue: 0,0:10:16.34,0:10:17.84,Default,,0,0,0,,It's-- It's a new thing.
+Dialogue: 0,0:10:17.96,0:10:20.21,Default,,0,0,0,,Human customs are terribly odd.
+Dialogue: 0,0:10:21.18,0:10:22.22,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:10:22.30,0:10:25.26,Default,,0,0,0,,You don't seem yourself today, Hisirdoux.
+Dialogue: 0,0:10:25.64,0:10:28.23,Default,,0,0,0,,Well, except for your inability\Nto tidy up.
+Dialogue: 0,0:10:32.35,0:10:35.10,Default,,0,0,0,,No more distractions. Go milk the Slorr.
+Dialogue: 0,0:10:35.19,0:10:36.65,Default,,0,0,0,,-But I--\N-Dismissed!
+Dialogue: 0,0:10:36.73,0:10:38.52,Default,,0,0,0,,I'm very impressed
+Dialogue: 0,0:10:38.61,0:10:41.91,Default,,0,0,0,,at how remarkably bad you are\Nat impersonating yourself.
+Dialogue: 0,0:10:42.11,0:10:44.91,Default,,0,0,0,,-[Steve] Hello? S-Sir Lancelot?\N-[birds chirping]
+Dialogue: 0,0:10:45.45,0:10:47.70,Default,,0,0,0,,Lance? Buddy?
+Dialogue: 0,0:10:47.79,0:10:48.79,Default,,0,0,0,,-[galloping]\N-[screams]
+Dialogue: 0,0:10:48.87,0:10:49.87,Default,,0,0,0,,Oy!
+Dialogue: 0,0:10:49.95,0:10:51.87,Default,,0,0,0,,[yelping, whimpers]
+Dialogue: 0,0:10:51.96,0:10:54.84,Default,,0,0,0,,Prepare yourself, lad. Ha ha ha!
+Dialogue: 0,0:10:54.92,0:10:57.21,Default,,0,0,0,,-[screams]\N-Let us spar.
+Dialogue: 0,0:10:57.30,0:10:58.30,Default,,0,0,0,,Krav Maga!
+Dialogue: 0,0:10:58.55,0:11:00.05,Default,,0,0,0,,Come at me, scrub lord!
+Dialogue: 0,0:11:00.13,0:11:02.34,Default,,0,0,0,,[laughs] A worthy insult.
+Dialogue: 0,0:11:02.43,0:11:05.56,Default,,0,0,0,,Let's see if your combat\Nis as good as your boasting.
+Dialogue: 0,0:11:05.64,0:11:07.89,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:11:07.97,0:11:09.60,Default,,0,0,0,,[Steve screams, grunts]
+Dialogue: 0,0:11:09.85,0:11:10.69,Default,,0,0,0,,Huzzah!
+Dialogue: 0,0:11:11.73,0:11:13.15,Default,,0,0,0,,[straining]
+Dialogue: 0,0:11:13.23,0:11:14.61,Default,,0,0,0,,[laughs] Whoo-hoo-hoo-hoo!
+Dialogue: 0,0:11:14.69,0:11:16.78,Default,,0,0,0,,Uh? [screaming]
+Dialogue: 0,0:11:16.94,0:11:17.77,Default,,0,0,0,,Die!
+Dialogue: 0,0:11:18.86,0:11:19.69,Default,,0,0,0,,Yah!
+Dialogue: 0,0:11:19.78,0:11:22.16,Default,,0,0,0,,When one fights,\Nall secrets are laid bare.
+Dialogue: 0,0:11:22.24,0:11:23.41,Default,,0,0,0,,And I know yours.
+Dialogue: 0,0:11:23.49,0:11:26.87,Default,,0,0,0,,You are no knight; you are a pretender.
+Dialogue: 0,0:11:26.95,0:11:28.49,Default,,0,0,0,,What? [stammering]
+Dialogue: 0,0:11:28.58,0:11:31.63,Default,,0,0,0,,You're not the first squire\Nwho faked noble lineage to seek glory.
+Dialogue: 0,0:11:31.70,0:11:33.62,Default,,0,0,0,,[chuckles] Your secret's safe with me.
+Dialogue: 0,0:11:33.71,0:11:36.34,Default,,0,0,0,,You've much to learn,\Nand I will train you.
+Dialogue: 0,0:11:36.42,0:11:39.46,Default,,0,0,0,,Really? [shouting] Ow!
+Dialogue: 0,0:11:39.71,0:11:41.63,Default,,0,0,0,,-[groans]\N-You are an odd squire,
+Dialogue: 0,0:11:41.71,0:11:45.17,Default,,0,0,0,,but you have a trustworthy face,\NSir Steve of Palchukia.
+Dialogue: 0,0:11:45.34,0:11:47.63,Default,,0,0,0,,Wow! Thanks, Sir Boss-man.
+Dialogue: 0,0:11:48.01,0:11:50.89,Default,,0,0,0,,You're like the really big brother\NI never wanted.
+Dialogue: 0,0:11:50.97,0:11:53.35,Default,,0,0,0,,-[clanging]\N-Really, really big.
+Dialogue: 0,0:11:53.44,0:11:54.44,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:11:54.52,0:11:55.77,Default,,0,0,0,,Oof!
+Dialogue: 0,0:11:59.77,0:12:01.90,Default,,0,0,0,,[Slorr chitters]
+Dialogue: 0,0:12:01.99,0:12:03.49,Default,,0,0,0,,[Douxie] Hey, girl.
+Dialogue: 0,0:12:03.86,0:12:04.90,Default,,0,0,0,,Just gonna...
+Dialogue: 0,0:12:04.99,0:12:08.29,Default,,0,0,0,,Just gonna come in\Nfor a quick little milking.
+Dialogue: 0,0:12:09.20,0:12:13.08,Default,,0,0,0,,-Just gonna be one little squeeze.\N-[squishes]
+Dialogue: 0,0:12:13.16,0:12:14.58,Default,,0,0,0,,[Slorr roars]
+Dialogue: 0,0:12:14.66,0:12:16.12,Default,,0,0,0,,[Douxie] No, no, no! Aah!
+Dialogue: 0,0:12:16.21,0:12:17.30,Default,,0,0,0,,[Slorr roars]
+Dialogue: 0,0:12:17.38,0:12:19.55,Default,,0,0,0,,[Douxie crying, whining]
+Dialogue: 0,0:12:19.63,0:12:21.26,Default,,0,0,0,,It's in my mouth!
+Dialogue: 0,0:12:22.71,0:12:25.55,Default,,0,0,0,,Uh... Morgana?
+Dialogue: 0,0:12:26.55,0:12:28.64,Default,,0,0,0,,Reporting for handmaiden duty.
+Dialogue: 0,0:12:29.22,0:12:30.18,Default,,0,0,0,,Hello?
+Dialogue: 0,0:12:30.89,0:12:31.85,Default,,0,0,0,,Morgana?
+Dialogue: 0,0:12:32.72,0:12:33.72,Default,,0,0,0,,Hello?
+Dialogue: 0,0:12:37.69,0:12:38.86,Default,,0,0,0,,The Shadow Staff.
+Dialogue: 0,0:12:40.94,0:12:43.07,Default,,0,0,0,,-[Morgana] Aren't you curious?\N-[door closes]
+Dialogue: 0,0:12:43.15,0:12:47.07,Default,,0,0,0,,My new handmaiden,\Nfamiliar with dark magics.
+Dialogue: 0,0:12:47.16,0:12:49.70,Default,,0,0,0,,-I saw it in the court.\N-What? N-No.
+Dialogue: 0,0:12:49.78,0:12:52.24,Default,,0,0,0,,-That was just--\N-What do you know of the Shadows?
+Dialogue: 0,0:12:52.33,0:12:54.25,Default,,0,0,0,,No idea what you're talking about.\N[chuckles]
+Dialogue: 0,0:12:54.33,0:12:56.54,Default,,0,0,0,,Don't play coy, little lamb.
+Dialogue: 0,0:12:56.87,0:12:59.87,Default,,0,0,0,,You're hiding your knowledge\Nfrom me and from Arthur.
+Dialogue: 0,0:13:00.21,0:13:02.38,Default,,0,0,0,,You stood against my brother\Nto save a Troll,
+Dialogue: 0,0:13:02.46,0:13:05.13,Default,,0,0,0,,a magical creature like myself,\Nlike us.
+Dialogue: 0,0:13:05.42,0:13:08.09,Default,,0,0,0,,The others fear our potential\Nand would quash it.
+Dialogue: 0,0:13:08.18,0:13:10.60,Default,,0,0,0,,But I do not fear magic.
+Dialogue: 0,0:13:10.80,0:13:12.26,Default,,0,0,0,,It is true strength.
+Dialogue: 0,0:13:12.35,0:13:13.60,Default,,0,0,0,,[chimes]
+Dialogue: 0,0:13:18.14,0:13:21.19,Default,,0,0,0,,{\i1}Aurai capernus umbra!{\i0}
+Dialogue: 0,0:13:28.95,0:13:29.78,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:13:32.74,0:13:33.66,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:13:33.74,0:13:37.79,Default,,0,0,0,,Will I ever be strong enough to save\Nthose who are different from his wrath?
+Dialogue: 0,0:13:39.29,0:13:41.00,Default,,0,0,0,,You're stronger than you know.
+Dialogue: 0,0:13:41.08,0:13:44.79,Default,,0,0,0,,Maybe you could convince him,\Nyour brother, to change,
+Dialogue: 0,0:13:45.00,0:13:46.34,Default,,0,0,0,,to set them all free.
+Dialogue: 0,0:13:46.55,0:13:48.64,Default,,0,0,0,,He was a good man once...
+Dialogue: 0,0:13:49.30,0:13:50.89,Default,,0,0,0,,but after he lost Gwen,
+Dialogue: 0,0:13:50.97,0:13:54.10,Default,,0,0,0,,the scars on his face\Nnow match the scars on his heart.
+Dialogue: 0,0:13:54.18,0:13:55.60,Default,,0,0,0,,Why would he listen to me now?
+Dialogue: 0,0:13:55.68,0:13:58.10,Default,,0,0,0,,Because people can surprise you sometimes.
+Dialogue: 0,0:13:58.85,0:14:03.36,Default,,0,0,0,,He's too arrogant to see his war\Nis misguided, but I must act.
+Dialogue: 0,0:14:03.44,0:14:05.11,Default,,0,0,0,,Arthur's bloodshed ends today.
+Dialogue: 0,0:14:05.19,0:14:07.73,Default,,0,0,0,,What is this treason you speak?
+Dialogue: 0,0:14:07.82,0:14:10.32,Default,,0,0,0,,-Brother! I only meant--\N-I've heard enough!
+Dialogue: 0,0:14:11.07,0:14:12.66,Default,,0,0,0,,Your sympathies blind you.
+Dialogue: 0,0:14:12.74,0:14:15.66,Default,,0,0,0,,These savage beasts never cease\Nto attack us on sight!
+Dialogue: 0,0:14:15.74,0:14:18.24,Default,,0,0,0,,Because you drive them from their homes,
+Dialogue: 0,0:14:18.41,0:14:22.50,Default,,0,0,0,,imprison them in the dungeon below,\Nand don't expect them to come for us?
+Dialogue: 0,0:14:23.46,0:14:25.63,Default,,0,0,0,,-[indistinct chatter]\N-[Arthur sighs]
+Dialogue: 0,0:14:26.17,0:14:27.13,Default,,0,0,0,,You're right.
+Dialogue: 0,0:14:27.34,0:14:28.93,Default,,0,0,0,,I've lost enough to them.
+Dialogue: 0,0:14:29.01,0:14:32.89,Default,,0,0,0,,I'll not endanger my people\Nby keeping enemies within these walls!
+Dialogue: 0,0:14:32.97,0:14:34.93,Default,,0,0,0,,Yes. Wait. Wait, you wouldn't--
+Dialogue: 0,0:14:35.01,0:14:38.01,Default,,0,0,0,,We destroy those monsters at dawn.
+Dialogue: 0,0:14:38.64,0:14:39.47,Default,,0,0,0,,No.
+Dialogue: 0,0:14:39.81,0:14:43.94,Default,,0,0,0,,I, uh-- I forgot how much\NI hate milking the Slorr.
+Dialogue: 0,0:14:44.02,0:14:45.27,Default,,0,0,0,,[sniffs, gags]
+Dialogue: 0,0:14:45.36,0:14:47.03,Default,,0,0,0,,-Ugh! Please!\N-[Steve groans]
+Dialogue: 0,0:14:47.11,0:14:49.78,Default,,0,0,0,,I think Lancelot broke my everything.
+Dialogue: 0,0:14:49.86,0:14:52.40,Default,,0,0,0,,-[wheezes]\N-And I still don't have the Time Map.
+Dialogue: 0,0:14:52.49,0:14:56.24,Default,,0,0,0,,One wrong move, and we will screw up\Nhistory without even knowing it.
+Dialogue: 0,0:14:56.33,0:14:58.33,Default,,0,0,0,,-[door opens, closes]\N-We have to change history!
+Dialogue: 0,0:14:58.62,0:15:01.66,Default,,0,0,0,,Arthur's had enough.\NThe Trolls are gonna die at sunrise!
+Dialogue: 0,0:15:01.87,0:15:03.25,Default,,0,0,0,,Oh, blimey Balroths!
+Dialogue: 0,0:15:03.33,0:15:06.08,Default,,0,0,0,,How are we supposed to stop this\Nand stay inconspicuous?
+Dialogue: 0,0:15:06.17,0:15:08.88,Default,,0,0,0,,It wouldn't be a problem\Nif I just had my Shadow Staff.
+Dialogue: 0,0:15:08.96,0:15:11.88,Default,,0,0,0,,I know you said to lay low,\Nbut we can't let Jim die.
+Dialogue: 0,0:15:12.05,0:15:15.85,Default,,0,0,0,,Yes. Let's see what this future Douxie\Nis capable of.
+Dialogue: 0,0:15:15.93,0:15:17.31,Default,,0,0,0,,You're right, sod the rules.
+Dialogue: 0,0:15:17.39,0:15:19.06,Default,,0,0,0,,It's time for a dungeon break.
+Dialogue: 0,0:15:19.89,0:15:22.52,Default,,0,0,0,,[both laughing]
+Dialogue: 0,0:15:22.94,0:15:25.19,Default,,0,0,0,,-[Galahad] No way!\N-[Lancelot] Ah! Oy!
+Dialogue: 0,0:15:25.27,0:15:29.57,Default,,0,0,0,,Young gentleman of Palchukia,\Njoin us in our nocturnal libations.
+Dialogue: 0,0:15:29.65,0:15:32.82,Default,,0,0,0,,We are looking for the Holy Grail!
+Dialogue: 0,0:15:32.90,0:15:34.19,Default,,0,0,0,,[slurping]
+Dialogue: 0,0:15:34.28,0:15:36.70,Default,,0,0,0,,Oh, well, it's not in that one either!
+Dialogue: 0,0:15:36.78,0:15:38.57,Default,,0,0,0,,-[both laugh]\N-[Steve chuckles]
+Dialogue: 0,0:15:38.66,0:15:40.95,Default,,0,0,0,,Where do you think you're going,\Nbuddy boy?
+Dialogue: 0,0:15:41.04,0:15:42.50,Default,,0,0,0,,Dude, I'm keeping the guards busy...
+Dialogue: 0,0:15:42.58,0:15:44.62,Default,,0,0,0,,[whispers] while having\Na righteous time! Ha!
+Dialogue: 0,0:15:44.87,0:15:47.04,Default,,0,0,0,,Yeah-heah! Drinking with knights!
+Dialogue: 0,0:15:47.13,0:15:49.97,Default,,0,0,0,,I'm so stoked\Nfor my first brew... uh, today.
+Dialogue: 0,0:15:50.05,0:15:51.64,Default,,0,0,0,,[Galahad] Pucker up, buttercup.
+Dialogue: 0,0:15:51.71,0:15:54.21,Default,,0,0,0,,This be my onion brew.
+Dialogue: 0,0:15:54.30,0:15:57.05,Default,,0,0,0,,It'll put some hair on your everywhere!
+Dialogue: 0,0:15:57.14,0:15:58.39,Default,,0,0,0,,-[laughs]\N-[nervous laugh] Cool.
+Dialogue: 0,0:15:58.47,0:15:59.64,Default,,0,0,0,,-[gurgles]\N-[Steve] Uh...
+Dialogue: 0,0:15:59.72,0:16:02.06,Default,,0,0,0,,[knights chanting] Chug! Chug!\NChug! Chug! Chug!
+Dialogue: 0,0:16:02.14,0:16:03.85,Default,,0,0,0,,-This is going to end badly.\N-Drink!
+Dialogue: 0,0:16:03.94,0:16:05.19,Default,,0,0,0,,-Ooh, I can't wait.\N-[cheers]
+Dialogue: 0,0:16:05.27,0:16:07.73,Default,,0,0,0,,For the glory of Merlin... [grunts]
+Dialogue: 0,0:16:07.81,0:16:11.81,Default,,0,0,0,,- For the glory of Merlin...\N-Ugh, stop saying that name.
+Dialogue: 0,0:16:11.90,0:16:14.40,Default,,0,0,0,,Merlin's in league with the fleshbags\Nwho put us here.
+Dialogue: 0,0:16:14.49,0:16:16.83,Default,,0,0,0,,I'm trying to manifest\Na Sword of Daylight.
+Dialogue: 0,0:16:16.91,0:16:19.20,Default,,0,0,0,,He made it to save the Trolls.
+Dialogue: 0,0:16:19.28,0:16:21.83,Default,,0,0,0,,Pfft, those guards must have hit you\Nharder than I thought, kid.
+Dialogue: 0,0:16:21.91,0:16:24.66,Default,,0,0,0,,-Nobody's saving anybody here.\N-[Claire] Jim!
+Dialogue: 0,0:16:24.91,0:16:26.20,Default,,0,0,0,,We're breaking you out.
+Dialogue: 0,0:16:26.29,0:16:29.21,Default,,0,0,0,,Your stay in Terror Tower is over, mate.
+Dialogue: 0,0:16:29.75,0:16:32.63,Default,,0,0,0,,And presto, one liberated Troll.
+Dialogue: 0,0:16:35.22,0:16:37.26,Default,,0,0,0,,Take that, death!\NI elude you once again--
+Dialogue: 0,0:16:37.34,0:16:38.72,Default,,0,0,0,,-Shh!\N-[muffled speech]
+Dialogue: 0,0:16:39.47,0:16:40.85,Default,,0,0,0,,[sizzling]
+Dialogue: 0,0:16:44.31,0:16:47.65,Default,,0,0,0,,-[chatter]\N-[chuckles, beatboxing]
+Dialogue: 0,0:16:47.73,0:16:49.98,Default,,0,0,0,,{\i1}♪ Call me Steve, all-state champ ♪{\i0}
+Dialogue: 0,0:16:50.06,0:16:52.52,Default,,0,0,0,,{\i1}♪ I'm chilling with my bros{\i0}\N{\i1}In this prison camp, unh ♪{\i0}
+Dialogue: 0,0:16:52.61,0:16:54.45,Default,,0,0,0,,-Such wordplay!\N-Whoo-hoo-hoo-hoo!
+Dialogue: 0,0:16:54.53,0:16:56.66,Default,,0,0,0,,-[knights laugh]\N-The lad's a poet!
+Dialogue: 0,0:16:56.74,0:16:59.99,Default,,0,0,0,,[beatboxing]\N{\i1}♪ I'm MC Steve and I'm here to say-- ♪{\i0}
+Dialogue: 0,0:17:00.07,0:17:01.28,Default,,0,0,0,,Oh, King Arthur!
+Dialogue: 0,0:17:01.45,0:17:03.08,Default,,0,0,0,,{\i1}♪ Boom, chicka, chicka-- ♪ {\i0}Ooh!
+Dialogue: 0,0:17:03.16,0:17:05.75,Default,,0,0,0,,-Arthur!\N-Men, draw your swords.
+Dialogue: 0,0:17:05.83,0:17:08.54,Default,,0,0,0,,It is time we rid Camelot of its enemies.
+Dialogue: 0,0:17:08.62,0:17:11.12,Default,,0,0,0,,{\i1}♪ My lord Arthur's in the building ♪{\i0}
+Dialogue: 0,0:17:11.21,0:17:14.09,Default,,0,0,0,,{\i1}♪ Watch out, y'all{\i0}\N{\i1}He's here to do some creep-killing ♪{\i0}
+Dialogue: 0,0:17:14.17,0:17:17.13,Default,,0,0,0,,{\i1}-♪ Get out of here ♪{\i0}\N-Now, now, everyone just stay calm.
+Dialogue: 0,0:17:17.22,0:17:18.93,Default,,0,0,0,,[all shouting]
+Dialogue: 0,0:17:19.01,0:17:21.85,Default,,0,0,0,,Lancelot, your squire seems\Ntouched in the head.
+Dialogue: 0,0:17:21.93,0:17:23.72,Default,,0,0,0,,[beatboxing]
+Dialogue: 0,0:17:23.81,0:17:26.44,Default,,0,0,0,,-Yes, sir! Thank you, sir!\N-[rumbling]
+Dialogue: 0,0:17:26.52,0:17:27.65,Default,,0,0,0,,-[grunts]\N-Wha--
+Dialogue: 0,0:17:28.39,0:17:29.35,Default,,0,0,0,,The beasts are free!
+Dialogue: 0,0:17:29.44,0:17:30.65,Default,,0,0,0,,-Stand to!\N-[clangs]
+Dialogue: 0,0:17:30.94,0:17:31.86,Default,,0,0,0,,Oh!
+Dialogue: 0,0:17:31.94,0:17:33.98,Default,,0,0,0,,-[screaming]\N-[Troll roars]
+Dialogue: 0,0:17:38.36,0:17:39.24,Default,,0,0,0,,[loud thud]
+Dialogue: 0,0:17:40.24,0:17:41.41,Default,,0,0,0,,-[loud thud]\N-[guard] Huh?
+Dialogue: 0,0:17:42.62,0:17:45.21,Default,,0,0,0,,[all shouting]
+Dialogue: 0,0:17:45.95,0:17:49.08,Default,,0,0,0,,[Steve screaming, whimpering]
+Dialogue: 0,0:17:49.17,0:17:50.34,Default,,0,0,0,,-[Troll chuckles]\N-[grunting]
+Dialogue: 0,0:17:50.42,0:17:52.92,Default,,0,0,0,,-Is this part of your plan?\N-I'm improvising!
+Dialogue: 0,0:17:53.00,0:17:55.42,Default,,0,0,0,,Quick, through the alleys!\NThey can't catch all of us!
+Dialogue: 0,0:17:55.63,0:17:57.17,Default,,0,0,0,,Knights of Camelot, after them!
+Dialogue: 0,0:17:57.26,0:17:58.68,Default,,0,0,0,,-Sound the alarms!\N-Oof!
+Dialogue: 0,0:17:58.88,0:18:02.59,Default,,0,0,0,,-Merlin! I mean, Sir Merlin, Sir Wizard...\N-[gnomes speaking gibberish]
+Dialogue: 0,0:18:02.68,0:18:04.81,Default,,0,0,0,,-[grumbles]\N-We have a situation!
+Dialogue: 0,0:18:04.89,0:18:06.77,Default,,0,0,0,,-[speaking gibberish]\N-Ow!
+Dialogue: 0,0:18:06.85,0:18:08.44,Default,,0,0,0,,[chuckles] No.
+Dialogue: 0,0:18:09.52,0:18:12.94,Default,,0,0,0,,{\an8}-[gnomes speaking gibberish]\N-I take that as you're not coming.
+Dialogue: 0,0:18:13.02,0:18:14.02,Default,,0,0,0,,[gnome giggling]
+Dialogue: 0,0:18:14.36,0:18:15.78,Default,,0,0,0,,[Claire and Douxie grunt]
+Dialogue: 0,0:18:16.98,0:18:18.44,Default,,0,0,0,,[Arthur] Did you see where they went?
+Dialogue: 0,0:18:19.49,0:18:20.53,Default,,0,0,0,,[Douxie] Quick! In here!
+Dialogue: 0,0:18:20.61,0:18:23.53,Default,,0,0,0,,This way, sir! Don't worry, sire,\NI'll freeze them on the spot.
+Dialogue: 0,0:18:23.62,0:18:25.12,Default,,0,0,0,,Then do it! This way, men!
+Dialogue: 0,0:18:25.28,0:18:26.57,Default,,0,0,0,,Charge!
+Dialogue: 0,0:18:32.38,0:18:34.47,Default,,0,0,0,,What trickery is this now?
+Dialogue: 0,0:18:34.54,0:18:35.75,Default,,0,0,0,,Oh, fuzz buckets!
+Dialogue: 0,0:18:35.84,0:18:38.09,Default,,0,0,0,,I must have cast an Infinite Hallway\Nby accident.
+Dialogue: 0,0:18:38.17,0:18:39.80,Default,,0,0,0,,You know how frustrating magic is.
+Dialogue: 0,0:18:39.88,0:18:42.17,Default,,0,0,0,,Uh, let me-- let me just find\Nthe right spell.
+Dialogue: 0,0:18:42.26,0:18:45.60,Default,,0,0,0,,Wizard, remove this enchantment\Nor I'll remove your head!
+Dialogue: 0,0:18:48.39,0:18:50.27,Default,,0,0,0,,-[gasps]\N-[Galahad grunting]
+Dialogue: 0,0:18:51.10,0:18:52.31,Default,,0,0,0,,-[shouts]\N-[dragon roars]
+Dialogue: 0,0:18:52.40,0:18:54.03,Default,,0,0,0,,Hagar's ghost!
+Dialogue: 0,0:18:54.23,0:18:55.73,Default,,0,0,0,,-Dragon on the loose!\N-[Trolls gasp]
+Dialogue: 0,0:18:55.82,0:18:56.95,Default,,0,0,0,,Get out! Dragon!
+Dialogue: 0,0:18:57.02,0:18:59.40,Default,,0,0,0,,-Morgana, I--\N-I couldn't stand by either.
+Dialogue: 0,0:18:59.49,0:19:00.37,Default,,0,0,0,,Go!
+Dialogue: 0,0:19:02.28,0:19:05.53,Default,,0,0,0,,Come on, skinny legs.\NI know a safe place, in the woods.
+Dialogue: 0,0:19:05.62,0:19:07.25,Default,,0,0,0,,You get them home, Trollhunter.
+Dialogue: 0,0:19:07.41,0:19:09.45,Default,,0,0,0,,I'll keep the knights busy\Nand find you later.
+Dialogue: 0,0:19:09.54,0:19:10.96,Default,,0,0,0,,Ugh, come on!
+Dialogue: 0,0:19:11.12,0:19:12.62,Default,,0,0,0,,We don't have time for this!
+Dialogue: 0,0:19:12.71,0:19:13.92,Default,,0,0,0,,-I promise!\N-[Jim gasps]
+Dialogue: 0,0:19:16.92,0:19:18.59,Default,,0,0,0,,The sun! Get back!
+Dialogue: 0,0:19:18.67,0:19:19.75,Default,,0,0,0,,Men, after them!
+Dialogue: 0,0:19:20.76,0:19:23.10,Default,,0,0,0,,-Get this open at once!\N-[knights shouting]
+Dialogue: 0,0:19:23.93,0:19:27.14,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:27.22,0:19:29.81,Default,,0,0,0,,[straining]
+Dialogue: 0,0:19:29.89,0:19:31.10,Default,,0,0,0,,[panting]
+Dialogue: 0,0:19:31.31,0:19:33.94,Default,,0,0,0,,[Claire gasping]
+Dialogue: 0,0:19:42.70,0:19:43.53,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:45.87,0:19:47.96,Default,,0,0,0,,-[wind whistling]\N-[gasps]
+Dialogue: 0,0:19:48.62,0:19:49.70,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:58.34,0:19:59.55,Default,,0,0,0,,Sorcery!
+Dialogue: 0,0:20:00.21,0:20:01.13,Default,,0,0,0,,Morgana!
+Dialogue: 0,0:20:06.43,0:20:09.43,Default,,0,0,0,,-[Arthur] Onward! Faster, men, faster!\N-[horse neighs]
+Dialogue: 0,0:20:11.77,0:20:13.31,Default,,0,0,0,,[growls, shouts]
+Dialogue: 0,0:20:13.39,0:20:17.06,Default,,0,0,0,,[panting] By the seven rings,\Nhow did you manage that?
+Dialogue: 0,0:20:17.15,0:20:18.78,Default,,0,0,0,,-[groans]\N-Whoa, whoa, whoa! Easy!
+Dialogue: 0,0:20:18.86,0:20:21.20,Default,,0,0,0,,-Don't let them get to the trees!\N-[horse neighs]
+Dialogue: 0,0:20:21.57,0:20:22.95,Default,,0,0,0,,[panting, groans]
+Dialogue: 0,0:20:23.95,0:20:24.78,Default,,0,0,0,,Aah!
+Dialogue: 0,0:20:24.99,0:20:25.82,Default,,0,0,0,,[blade rings]
+Dialogue: 0,0:20:26.61,0:20:27.61,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:20:27.91,0:20:29.62,Default,,0,0,0,,-[groans]\N-[horse neighs]
+Dialogue: 0,0:20:29.70,0:20:31.87,Default,,0,0,0,,[Gunmar growls]
+Dialogue: 0,0:20:31.95,0:20:33.16,Default,,0,0,0,,[roars]
+Dialogue: 0,0:20:33.25,0:20:35.54,Default,,0,0,0,,Who wanders into my woods?
+Dialogue: 0,0:20:36.25,0:20:38.42,Default,,0,0,0,,-[horse neighs]\N-Hold, men! Hold!
+Dialogue: 0,0:20:38.50,0:20:39.42,Default,,0,0,0,,Gunmar?
+Dialogue: 0,0:20:40.54,0:20:44.59,Default,,0,0,0,,Little king, these Wild Woods\Nare my domain.
+Dialogue: 0,0:20:44.97,0:20:48.81,Default,,0,0,0,,I command the souls\Nof all under its shade,
+Dialogue: 0,0:20:48.89,0:20:53.77,Default,,0,0,0,,-and I decide who lives or dies!\N-[knight screams]
+Dialogue: 0,0:20:55.02,0:20:56.02,Default,,0,0,0,,-[thuds]\N-[knight grunts]
+Dialogue: 0,0:20:56.10,0:20:59.73,Default,,0,0,0,,You can only push us so far, human.
+Dialogue: 0,0:20:59.81,0:21:01.81,Default,,0,0,0,,-[horse neighs]\N-This isn't over!
+Dialogue: 0,0:21:02.32,0:21:04.99,Default,,0,0,0,,War is coming!
+Dialogue: 0,0:21:06.74,0:21:10.08,Default,,0,0,0,,Can't believe I'm saying this,\Nbut thank you, Morgana.
+Dialogue: 0,0:21:10.24,0:21:12.03,Default,,0,0,0,,Thank you, handmaiden.
+Dialogue: 0,0:21:12.12,0:21:13.29,Default,,0,0,0,,You inspired me.
+Dialogue: 0,0:21:13.45,0:21:14.66,Default,,0,0,0,,Now keep your head down.
+Dialogue: 0,0:21:14.75,0:21:16.17,Default,,0,0,0,,I will handle my brother.
+Dialogue: 0,0:21:16.54,0:21:18.50,Default,,0,0,0,,Arthur is furious.
+Dialogue: 0,0:21:18.58,0:21:19.92,Default,,0,0,0,,He's locked down the castle.
+Dialogue: 0,0:21:20.00,0:21:23.71,Default,,0,0,0,,Luckily, he thinks you're so incompetent,\Nyou can't be a suspect.
+Dialogue: 0,0:21:23.80,0:21:26.59,Default,,0,0,0,,At least we got Jim\Nand the prisoners away safe.
+Dialogue: 0,0:21:27.01,0:21:29.22,Default,,0,0,0,,-Where are you going?\N-To get that Time Map.
+Dialogue: 0,0:21:29.30,0:21:30.80,Default,,0,0,0,,Hopefully with Arthur on the hunt,
+Dialogue: 0,0:21:30.89,0:21:33.39,Default,,0,0,0,,I've got a chance\Nto finally snatch that thing.
+Dialogue: 0,0:21:45.65,0:21:46.90,Default,,0,0,0,,[safe buzzes]
+Dialogue: 0,0:21:49.45,0:21:51.49,Default,,0,0,0,,[safe buzzing]
+Dialogue: 0,0:21:51.57,0:21:53.41,Default,,0,0,0,,-[Merlin] Looking for this?\N-[gasps]
+Dialogue: 0,0:21:56.37,0:21:58.62,Default,,0,0,0,,Or perhaps this?
+Dialogue: 0,0:21:58.71,0:22:00.42,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:22:00.50,0:22:02.79,Default,,0,0,0,,Oh, fuzz buckets!
+Dialogue: 0,0:22:03.34,0:22:05.72,Default,,0,0,0,,[past Douxie snoring]
+Dialogue: 0,0:22:05.80,0:22:08.68,Default,,0,0,0,,[theme music playing]
